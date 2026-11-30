@@ -46,8 +46,8 @@
 
   <!-- Eyebrow -->
   <circle cx="42" cy="40" r="4" fill="#34D399" class="live-dot"/>
-  <text x="54" y="44" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">KAMAL SANDHU · DATA, ANALYTICS &amp; APPLIED AI</text>
-  <rect x="420" y="34" width="7" height="12" rx="1" fill="#38BDF8" class="blink"/>
+  <text x="54" y="44" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">DATA · ANALYTICS · APPLIED AI</text>
+  <rect x="304" y="34" width="7" height="12" rx="1" fill="#38BDF8" class="blink"/>
 
   <!-- Headline -->
   <text x="38" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26.5" font-weight="800" letter-spacing="-0.5">Where AI works — and where it breaks.</text>

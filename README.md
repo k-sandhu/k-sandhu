@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Kamal Sandhu — Where AI works and where it breaks" src="./assets/banner-dark.svg" width="100%">
+    <img alt="Where AI works — and where it breaks" src="./assets/banner-dark.svg" width="100%">
   </picture>
 </p>
 
@@ -12,7 +12,7 @@
   <a href="https://k-sandhu.github.io/visual-explainer-skills/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gallery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gallery-light.svg"><img alt="Visual Explainers Gallery" src="./assets/gallery-dark.svg"></picture></a>
 </p>
 
-Hi, I'm **Kamal Sandhu**. I work in data, analytics, and applied AI — building practical tools and running hands-on tests against real business workflows to see **where AI genuinely helps today, where it breaks down, and what guardrails make it safe to trust in real operations.**
+I work in data, analytics, and applied AI — building practical tools and running hands-on tests against real business workflows to see **where AI genuinely helps today, where it breaks down, and what guardrails make it safe to trust in real operations.**
 
 > **New here or non-technical?** Start with the [**Interactive Visual Explainers Gallery →**](https://k-sandhu.github.io/visual-explainer-skills/) — short, animated walkthroughs you can read on a phone, with no code required.
 
