@@ -2,17 +2,23 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Where AI works — and where it breaks" src="./assets/banner-dark.svg" width="100%">
+    <img alt="Kamal Sandhu — Where AI works and where it breaks" src="./assets/banner-dark.svg" width="100%">
   </picture>
 </p>
 
-An open-source lab testing practical questions on real business work: **where can AI genuinely create value today, where does it still break down, and what guardrails are needed before trusting it with real operations?**
+<p align="center">
+  <a href="https://www.linkedin.com/in/kamal-sandhu-mba-78a390a1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-light.svg"><img alt="Connect on LinkedIn" src="./assets/linkedin-dark.svg"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://k-sandhu.github.io/visual-explainer-skills/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gallery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gallery-light.svg"><img alt="Visual Explainers Gallery" src="./assets/gallery-dark.svg"></picture></a>
+</p>
+
+Hi, I'm **Kamal Sandhu**. I work in data, analytics, and applied AI — building practical tools and running hands-on tests against real business workflows to see **where AI genuinely helps today, where it breaks down, and what guardrails make it safe to trust in real operations.**
 
 > **New here or non-technical?** Start with the [**Interactive Visual Explainers Gallery →**](https://k-sandhu.github.io/visual-explainer-skills/) — short, animated walkthroughs you can read on a phone, with no code required.
 
 ---
 
-### Core Focus Areas
+### Featured Projects
 
 <p align="center">
   <a href="https://github.com/k-sandhu/experiment-notebooks"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/experiment-notebooks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/experiment-notebooks-light.svg"><img alt="AI Evaluation & Governance Benchmarks (experiment-notebooks)" src="./assets/cards/experiment-notebooks-dark.svg" width="49%"></picture></a>
@@ -36,7 +42,7 @@ An open-source lab testing practical questions on real business work: **where ca
 
 ---
 
-### A Few Surprising Findings from the Lab
+### A Few Surprising Findings
 
 *You don't need to read code to follow these — each study tests a real business or reliability question and measures AI head-to-head against a clear baseline. Click the chart to explore the plain-English write-ups.*
 
@@ -50,14 +56,16 @@ An open-source lab testing practical questions on real business work: **where ca
   </a>
 </p>
 
-### Also on the Workbench
+### More Projects
 
+- [**operating-model-atlas**](https://github.com/k-sandhu/operating-model-atlas) — step-by-step operating models for eleven kinds of organisation (443 process workflows from public sources) with a validator, simulator, and process explorer
+- [**dq-sentinel**](https://github.com/k-sandhu/dq-sentinel) — LLM-native data quality monitoring with auto-profiling, generated checks, exception triage, ML outlier detection, and an agentic SQL root-cause analyst
 - [**agent-skill-enterprise-data-ecosystems**](https://github.com/k-sandhu/agent-skill-enterprise-data-ecosystems) — pairs with `emulators` to generate realistic multi-system enterprise SQL databases with lineage and controlled data defects for safe agent testing
-- [**indus-valley-script**](https://github.com/k-sandhu/indus-valley-script) — open, source-linked research knowledge base exploring how humans and AI agents can collaborate in parallel on an undeciphered ancient script
 - [**vannor**](https://github.com/k-sandhu/vannor) — open-source on-premise anti-money-laundering (AML) reference prototype covering sanctions screening, watchlists, case workflows, and transaction monitoring
+- [**indus-valley-script**](https://github.com/k-sandhu/indus-valley-script) — open, source-linked research knowledge base exploring how humans and AI agents can collaborate in parallel on an undeciphered ancient script
 
 ---
 
 <p align="center">
-  <code>Applied AI &amp; Agents</code> · <code>Evaluation &amp; Governance</code> · <code>Enterprise Sandboxes</code> · <code>Visual Explainers</code> · <code>Python &amp; SQL</code>
+  <a href="https://www.linkedin.com/in/kamal-sandhu-mba-78a390a1/">LinkedIn</a> · <code>Applied AI &amp; Agents</code> · <code>Evaluation &amp; Governance</code> · <code>Enterprise Sandboxes</code> · <code>Visual Explainers</code> · <code>Python &amp; SQL</code>
 </p>
