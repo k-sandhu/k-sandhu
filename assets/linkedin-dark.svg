@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="212" height="34" viewBox="0 0 212 34" fill="none">
-  <rect x="0.75" y="0.75" width="210.5" height="32.5" rx="8" fill="#111D32" stroke="#1E3A5F" stroke-width="1.2"/>
-  <rect x="11" y="8" width="18" height="18" rx="3.5" fill="#0A66C2"/>
-  <circle cx="15.8" cy="13.2" r="1.05" fill="#FFFFFF"/>
-  <rect x="14.9" y="15.2" width="1.8" height="6.3" rx="0.2" fill="#FFFFFF"/>
-  <path d="M18.3 15.2H20.0V16.1C20.38 15.52 21.05 15.05 22.05 15.05C23.75 15.05 25.1 16.05 25.1 18.05V21.5H23.3V18.35C23.3 17.35 22.85 16.68 21.88 16.68C20.9 16.68 20.1 17.35 20.1 18.45V21.5H18.3V15.2Z" fill="#FFFFFF"/>
-  <text x="39" y="21.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Connect on LinkedIn ↗</text>
-</svg>

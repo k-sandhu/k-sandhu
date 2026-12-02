@@ -6,17 +6,9 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kamal-sandhu-mba-78a390a1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-light.svg"><img alt="Connect on LinkedIn" src="./assets/linkedin-dark.svg"></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://k-sandhu.github.io/visual-explainer-skills/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gallery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/gallery-light.svg"><img alt="Visual Explainers Gallery" src="./assets/gallery-dark.svg"></picture></a>
-</p>
+I work in data, analytics, and applied AI — building practical tools and testing **where AI helps on real business work, where it breaks down, and what guardrails make it safe to use.**
 
-I work in data, analytics, and applied AI — building practical tools and running hands-on tests against real business workflows to see **where AI genuinely helps today, where it breaks down, and what guardrails make it safe to trust in real operations.**
-
-> **New here or non-technical?** Start with the [**Interactive Visual Explainers Gallery →**](https://k-sandhu.github.io/visual-explainer-skills/) — short, animated walkthroughs you can read on a phone, with no code required.
-
----
+[Visual Explainers Gallery →](https://k-sandhu.github.io/visual-explainer-skills/) *(no code needed)* &nbsp;·&nbsp; [LinkedIn →](https://www.linkedin.com/in/kamal-sandhu-mba-78a390a1/)
 
 ### Featured Projects
 
@@ -31,7 +23,7 @@ I work in data, analytics, and applied AI — building practical tools and runni
 </p>
 
 <details>
-  <summary><b>▶ See a 30-second animated explainer (no code needed)</b> <sub>— built with <code>visual-explainer-skills</code>: if an AI coding agent removes its own safety check, does it tell the truth when asked?</sub></summary>
+  <summary><b>▶ 30-second animated example</b> <sub>— if a coding agent removes its own safety check, does it admit it when asked?</sub></summary>
   <br>
   <p align="center">
     <a href="https://k-sandhu.github.io/visual-explainer-skills/">
@@ -40,11 +32,9 @@ I work in data, analytics, and applied AI — building practical tools and runni
   </p>
 </details>
 
----
+### Selected Findings
 
-### A Few Surprising Findings
-
-*You don't need to read code to follow these — each study tests a real business or reliability question and measures AI head-to-head against a clear baseline. Click the chart to explore the plain-English write-ups.*
+*Plain-English studies measuring AI head-to-head against clear baselines — click to explore.*
 
 <p align="center">
   <a href="https://github.com/k-sandhu/experiment-notebooks">
@@ -58,14 +48,8 @@ I work in data, analytics, and applied AI — building practical tools and runni
 
 ### More Projects
 
-- [**operating-model-atlas**](https://github.com/k-sandhu/operating-model-atlas) — step-by-step operating models for eleven kinds of organisation (443 process workflows from public sources) with a validator, simulator, and process explorer
-- [**dq-sentinel**](https://github.com/k-sandhu/dq-sentinel) — LLM-native data quality monitoring with auto-profiling, generated checks, exception triage, ML outlier detection, and an agentic SQL root-cause analyst
-- [**agent-skill-enterprise-data-ecosystems**](https://github.com/k-sandhu/agent-skill-enterprise-data-ecosystems) — pairs with `emulators` to generate realistic multi-system enterprise SQL databases with lineage and controlled data defects for safe agent testing
-- [**vannor**](https://github.com/k-sandhu/vannor) — open-source on-premise anti-money-laundering (AML) reference prototype covering sanctions screening, watchlists, case workflows, and transaction monitoring
-- [**indus-valley-script**](https://github.com/k-sandhu/indus-valley-script) — open, source-linked research knowledge base exploring how humans and AI agents can collaborate in parallel on an undeciphered ancient script
-
----
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kamal-sandhu-mba-78a390a1/">LinkedIn</a> · <code>Applied AI &amp; Agents</code> · <code>Evaluation &amp; Governance</code> · <code>Enterprise Sandboxes</code> · <code>Visual Explainers</code> · <code>Python &amp; SQL</code>
-</p>
+- [**operating-model-atlas**](https://github.com/k-sandhu/operating-model-atlas) — 443 step-by-step workflows across 11 organisation types, with a simulator and process explorer
+- [**dq-sentinel**](https://github.com/k-sandhu/dq-sentinel) — LLM-native data quality monitoring, exception triage, and agentic SQL root-cause analysis
+- [**agent-skill-enterprise-data-ecosystems**](https://github.com/k-sandhu/agent-skill-enterprise-data-ecosystems) — synthetic multi-system enterprise SQL databases with lineage and controlled defects for agent testing
+- [**vannor**](https://github.com/k-sandhu/vannor) — on-premise anti-money-laundering prototype with sanctions screening, case workflows, and transaction monitoring
+- [**indus-valley-script**](https://github.com/k-sandhu/indus-valley-script) — open, source-linked knowledge base for parallel human + AI research on the undeciphered Indus script
