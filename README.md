@@ -48,7 +48,6 @@ I work in data, analytics, and applied AI — building practical tools and testi
 
 ### More Projects
 
-- [**operating-model-atlas**](https://github.com/k-sandhu/operating-model-atlas) — 443 step-by-step workflows across 11 organisation types, with a simulator and process explorer
 - [**dq-sentinel**](https://github.com/k-sandhu/dq-sentinel) — LLM-native data quality monitoring, exception triage, and agentic SQL root-cause analysis
 - [**agent-skill-enterprise-data-ecosystems**](https://github.com/k-sandhu/agent-skill-enterprise-data-ecosystems) — synthetic multi-system enterprise SQL databases with lineage and controlled defects for agent testing
 - [**vannor**](https://github.com/k-sandhu/vannor) — on-premise anti-money-laundering prototype with sanctions screening, case workflows, and transaction monitoring
